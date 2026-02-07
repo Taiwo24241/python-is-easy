@@ -18,7 +18,7 @@ def to_do_list():
             for task in tasks:
                 print(f"_{task}")
         elif choice == "4":
-            break
+            return
         else:
             print("Invalid input")
 to_do_list()
